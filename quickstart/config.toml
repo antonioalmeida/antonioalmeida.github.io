@@ -1,5 +1,5 @@
 baseURL = "https://antonioalmeida.github.io"
-languageCode = "en-us"
+locale = "en-us"
 title = "António Almeida"
 theme = "tex"
 copyright = "&copy; António Almeida</a> 2024"
